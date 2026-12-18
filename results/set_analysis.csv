@@ -1,0 +1,21 @@
+analysis,group,items
+mutation positions,common (all samples),7
+mutation positions,unique to Sample_1,12
+mutation positions,unique to Sample_2,9
+mutation positions,unique to Sample_3,15
+motifs,common (all samples),GAATTC
+motifs,unique to Sample_1,
+motifs,unique to Sample_2,
+motifs,unique to Sample_3,GCATTC
+positions of motif GAATTC,common (all samples),0
+positions of motif GAATTC,unique to Sample_1,
+positions of motif GAATTC,unique to Sample_2,
+positions of motif GAATTC,unique to Sample_3,
+positions of motif CCGG,common (all samples),
+positions of motif CCGG,unique to Sample_1,
+positions of motif CCGG,unique to Sample_2,
+positions of motif CCGG,unique to Sample_3,
+positions of motif GCATTC,common (all samples),
+positions of motif GCATTC,unique to Sample_1,
+positions of motif GCATTC,unique to Sample_2,
+positions of motif GCATTC,unique to Sample_3,14

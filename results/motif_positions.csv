@@ -1,0 +1,10 @@
+id,motif,count,positions
+Sample_1,GAATTC,2,0;14
+Sample_1,CCGG,1,8
+Sample_1,GCATTC,0,
+Sample_2,GAATTC,2,0;14
+Sample_2,CCGG,0,
+Sample_2,GCATTC,0,
+Sample_3,GAATTC,1,0
+Sample_3,CCGG,1,8
+Sample_3,GCATTC,1,14
